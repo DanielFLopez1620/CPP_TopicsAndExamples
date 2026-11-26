@@ -5,7 +5,7 @@
 
 /**
  * Chrono is a library related with time and dates, it know as a general 
- * purpuse library (one of the general purpose libraries that will be
+ * purpose library (one of the general purpose libraries that will be
  * covered for the module 6). You can include it by adding <chrono> header and
  * use the std::chrono namespace, so go to the code belows and let's explore
  * what it can offer. 
